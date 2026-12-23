@@ -1,0 +1,1 @@
+{"name":"myst-plandalf","version":"1.0.0","type":"module","author":"Plandalf","license":"MIT","description":"Plandalf directives for MyST","exports":"./myst-plandalf.mjs","files":["myst-plandalf.mjs","logo.png"],"scripts":{"test":"node test.mjs"}}
